@@ -36,3 +36,18 @@ export interface PipelineStats {
   responseTimeDeltaPct: number
 }
 
+export interface QualificationRules {
+  minBudget: number
+  timelineOptions: {
+    within30Days: boolean
+    twoToThreeMonths: boolean
+    threeToSixMonths: boolean
+    sixPlusMonths: boolean
+  }
+  mortgageStatus: {
+    preApproved: boolean
+    inProcess: boolean
+    none: boolean
+  }
+  minScoreRequired: number
+}
